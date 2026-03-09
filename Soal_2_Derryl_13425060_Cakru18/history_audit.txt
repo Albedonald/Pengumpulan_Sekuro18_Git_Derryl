@@ -1,0 +1,30 @@
+   10  cd ../
+   11  uname -sr && whoami
+   12  sudo apt update
+   13  apt list --upgradable
+   14  which g++ > compiler_trace.log && g++ --version | head -n 1 >> compiler_trace.log
+   15  efedfs
+   16  mkdir recovery_ops
+   17  ls
+   18  cd recovery_ops
+   19  wget https://raw.githubusercontent.com/aryadiiptaa/YESS/refs/heads/main/system_raw.txt
+   20  head -n 1260 system_raw.txt | tail -n 11 > recovered_sector.txt
+   21  ls
+   22  rm system_raw.txt
+   23  ls
+   24  code .
+   25  history | tail -n 30 > history_audit.txt
+   26  ls
+   27  sudo apt install build-essential
+   28  ls
+   29  which g++ > compiler_trace.log && g++ --version | head -n 1 >> compiler_trace.log
+   30  ls
+   31  mkdir ~/recovery_ops
+   32  cd ~/recovery_ops
+   33  wget https://raw.githubusercontent.com/aryadiiptaa/YESS/refs/heads/main/system_raw.txt
+   34  head -n 1260 system_raw.txt | tail -n 11 > recovered_sector.txt
+   35  ls
+   36  rm system_raw.txt
+   37  ls
+   38  code .
+   39  history | tail -n 30 > history_audit.txt
